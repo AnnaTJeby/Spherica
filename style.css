@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 80px;
+}
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-text p {
+    font-size: 12px;
+    color: #2e759b;
+    letter-spacing: 4px;
+    text-transform: none;
+}
+
+.logo img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: 800;
+
+    background: linear-gradient(90deg,
+            #60a5fa,
+            #8b5cf6);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d1d5db;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+
+    background: linear-gradient(90deg,
+            #ffffff,
+            #60a5fa,
+            #8b5cf6);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+
+    font-size: 1.2rem;
+    color: #94a3b8;
+
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.primary-btn {
+
+    background: linear-gradient(90deg,
+            #2563eb,
+            #7c3aed);
+
+    color: white;
+
+    border: none;
+
+    padding: 14px 30px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+
+    background: transparent;
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    padding: 14px 30px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
