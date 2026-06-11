@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spherica Workspace</title>
+
+    <link rel="stylesheet" href="workspace.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <h1>Spherica</h1>
+
+        <div class="actions">
+            <button class="save-btn">Save</button>
+            <button class="publish-btn">Publish</button>
+        </div>
+    </header>
+
+    <main class="workspace">
+        <div class="sidebar">
+
+            <h3>Sections</h3>
+
+            <ul>
+                <li>👤 About</li>
+                <li>🛠 Skills</li>
+                <li>📂 Projects</li>
+                <li>📞 Contact</li>
+            </ul>
+            <h3 class="theme-title">Themes</h3>
+
+            <div class="theme-buttons">
+                <button onclick="setTheme('dark')">🌙 Dark</button>
+                <button onclick="setTheme('light')">☀️ Light</button>
+                <button onclick="setTheme('purple')">💜 Purple</button>
+            </div>
+
+        </div>
+
+        <!-- Editor -->
+        <section class="editor">
+
+            <h2>Portfolio Editor</h2>
+
+            <label>Name</label>
+            <input type="text" id="nameInput" placeholder="Your Name">
+
+            <label>Headline</label>
+            <input type="text" id="headlineInput" placeholder="Software Engineer">
+
+            <label>About Me</label>
+            <textarea id="aboutInput" placeholder="Tell people about yourself"></textarea>
+
+            <label>Skills</label>
+            <input type="text" id="skillsInput" placeholder="Python, SQL, React">
+
+            <label>Projects</label>
+            <textarea id="projectsInput" placeholder="Describe your projects"></textarea>
+
+        </section>
+
+        <!-- Preview -->
+        <section class="preview">
+
+            <h2>Live Preview</h2>
+
+            <div class="portfolio-preview">
+
+                <h1 id="previewName">
+                    Your Name
+                </h1>
+
+                <h3 id="previewHeadline">
+                    Your Headline
+                </h3>
+
+                <p id="previewAbout">
+                    Your about section will appear here.
+                </p>
+
+                <div class="preview-block">
+                    <h4>Skills</h4>
+                    <p id="previewSkills">
+                        Your skills will appear here.
+                    </p>
+                </div>
+
+                <div class="preview-block">
+                    <h4>Projects</h4>
+                    <p id="previewProjects">
+                        Your projects will appear here.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="workspace.js"></script>
+
+</body>
+
+</html>
